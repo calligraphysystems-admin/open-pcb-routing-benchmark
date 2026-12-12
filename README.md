@@ -35,6 +35,15 @@ Have an unrouted KiCad (`.kicad_pcb`), Altium (`.PcbDoc`), Eagle (`.brd`), or Sp
 
 ---
 
+## Lead Poured 4-Layer Reference-Plane Proofs (`Press B` Refill-All-Zones Verified)
+
+| 1. 4L Dense QFN — Unbroken Solid `In1.Cu` GND & `In2.Cu` `+3V3` Planes | 2. 4L 471-Pad Mixed-Signal — Split `GND/GNDA` & `+5V/+3V3/+9V` Planes |
+| :---: | :---: |
+| ![4-Layer Dense QFN Solid Reference Planes 0-DRC Proof](assets/poured_4l_qfn_solid_planes_0drc.png) | ![4-Layer 471-Pad Split Planes 0-DRC Proof](assets/poured_4l_471pad_split_planes_0drc.png) |
+| **Native KiCad 9 Rules:** `0.172 mm` min clearance • `0.10 mm` Default width (`0.075 mm` min) • `0.40/0.20 mm` via (`0.05 mm` annular ring)<br>**Post-Zone-Fill (`Press B`):** **`0` Opens • `0` Cu DRC • `0` VIPPO** | **Native KiCad 9 Rules:** `0.10 mm` min clearance • `0.10 mm` Default / `0.125 mm` `100Ω` / `0.16 mm` `50Ω` / `0.80 mm` Power • `0.40/0.20 mm` via (`0.10 mm` annular ring)<br>**Post-Zone-Fill (`Press B`):** **`0` Opens • `0` Cu DRC • `0` VIPPO** |
+
+---
+
 ## Suite A — `20 / 20` `PCBench Tier T` Challenge & Frontier Suite (`100.0%` Completion, `0` DRC)
 
 The 20 open-source boards below comprise the community `PCBench` benchmark and Frontier challenge suite (including the 10 Frontier boards `t11`–`t20` where standard open-source routers leave unrouted nets, create clearance violations, or stall on multi-pass congestion):
@@ -68,13 +77,15 @@ The 20 open-source boards below comprise the community `PCBench` benchmark and F
 | :---: | :---: |
 | ![t05 DAC-ADAU1966 4-Layer Copper Proof](assets/t05_dac_adau1966_4layer_2663segs_0drc_copper.png) | ![t15 PocketBone 4-Layer SBC Copper Proof](assets/t15_pocketbone_4layer_1257segs_0drc_copper.png) |
 
-| `t20_ti_cc3200_quadcopter` (4-Layer RF Quadcopter Flight Controller — `1,252` segs, `104` vias) | `Karabas-Nano` (2-Layer 738-Pad / 928-Connection Retro Z80 Torture Board) |
-| :---: | :---: |
-| ![t20 CC3200 Quadcopter 4-Layer Copper Proof](assets/t20_cc3200_quadcopter_4layer_1252segs_0drc_copper.png) | ![Karabas-Nano 2-Layer 738 Pads 0-DRC Copper Proof](assets/karabas_nano_2layer_738pads_0drc_copper.png) |
+| `t20_ti_cc3200_quadcopter` (4-Layer RF Quadcopter Flight Controller — `1,252` segs, `104` vias) |
+| :---: |
+| ![t20 CC3200 Quadcopter 4-Layer Copper Proof](assets/t20_cc3200_quadcopter_4layer_1252segs_0drc_copper.png) |
 
 ---
 
 ## Suite B — `13 / 13` `PCBench Tier D` High-Density Torture Boards (`100.0%` Routed / `0` Native KiCad DRC)
+
+> *Note:* Upstream `PCBench Tier D` community fixtures (`Karabas-Nano`, `Decelerator-4030`) preserve the original authors' unpoured inputs and silkscreen verbatim; the poured 4-layer solid and split-plane copper proofs lead at the top of this README above.
 
 | # | Board Name | Copper Layers | Pads | Routed Nets / Connections | Unconnected Items | Native KiCad Copper DRC Errors |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -91,6 +102,10 @@ The 20 open-source boards below comprise the community `PCBench` benchmark and F
 | 11 | **Teensy 4.1 Mixed-Signal Breakout Carrier** | `2L` | `445` | `134` nets | **`0` (`100.0%`)** | **`0`** |
 | 12 | **ESP32-S3 IEEE 802.3af PoE Industrial Gateway** | `4L` | `410` | `128` nets | **`0` (`100.0%`)** | **`0`** |
 | 13 | **RoyalBlue 54L Custom Mechanical Keyboard Matrix** | `4L` | `388` | `118` nets | **`0` (`100.0%`)** | **`0`** |
+
+| `Karabas-Nano` (2L 738p) 350-DPI Copper Proof | `Karabas-Nano` Raytraced 3D View |
+| :---: | :---: |
+| ![Karabas-Nano 2-Layer 738 Pads 0-DRC Copper Proof](assets/karabas_nano_2layer_738pads_0drc_copper.png) | ![Karabas-Nano 2-Layer 738 Pads 3D View](assets/karabas_nano_2layer_738pads_0drc_3d.png) |
 
 | `Decelerator-4030` 350-DPI Copper Proof | `Decelerator-4030` Raytraced 3D View |
 | :---: | :---: |
