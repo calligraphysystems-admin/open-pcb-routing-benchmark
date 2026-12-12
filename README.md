@@ -26,8 +26,8 @@ Have an unrouted KiCad (`.kicad_pcb`), Altium (`.PcbDoc`), Eagle (`.brd`), or Sp
 1. **Drop It into the Browser (`$0` Upfront)**: **[https://calligraphyeda.com](https://calligraphyeda.com)** (or click one of the **1-Tap Live Demo Boards** at the top of the page — even on mobile).
 2. **Inspect the 350-DPI Copper Proof & 3D WebGL View**: Zoom into every fine-pitch pad entry, differential pair, and ground return transition before paying a cent.
 3. **Open-Hardware & First-Board Grants**:
-   - **`OPENHW` (`$0.00` Free Unlock)**: Working on an open-source hardware board with a public GitHub repo? Enter code **`OPENHW`** with your repo URL to unlock the full routed `.kicad_pcb` + Gerbers + IPC-D-356 + 3D HTML5 bundle for `$0.00` (5/day).
-   - **`PROTOTYPE1` (`$1.00` First-Board Prototype Pass)**: Unlock your first private 2-layer breakout board (`<= 150` pads) for `$1.00 USDC` on Base (5/day).
+   - **`OPENHW` (`$0.00` Free Open-Hardware Grant)**: Working on an open-source 2L board (`<= 250` pads) with a public GitHub repo? Enter code **`OPENHW`** to unlock the full routed `.kicad_pcb` + Gerbers + IPC-D-356 + 3D HTML5 bundle for `$0.00` (no wallet required).
+   - **2-Lane Co-Processor & Turnkey Pricing**: Pure copper routing via Web or MCP/`x402` starts at **`$3` (2L `<= 250` pads) / `$9` (4L `<= 300` pads) / `$29` (Dense 4L `<= 600` pads)**, or full Turnkey Fab (Gerbers, BOM, CPL & 3D Nodal Sign-Off) at **`$49` (2L) / `$149` (4L)** — `$0` unless verified to `0` opens and `0` native KiCad copper DRC violations post-zone-fill.
    - **1-Line Claude Code / Cursor MCP Co-Processor**:
      ```bash
      claude mcp add --transport http calligraphy-eda https://calligraphyeda.com/api/v1/mcp
