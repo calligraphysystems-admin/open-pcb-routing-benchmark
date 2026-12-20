@@ -11,6 +11,7 @@ Asserts strictly:
 """
 
 import argparse
+import glob
 import json
 import os
 import shutil
@@ -77,8 +78,34 @@ def run_kicad_drc(pcb_path: str) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verify 100.0% net completion and 0 native KiCad DRC errors.")
-    parser.add_argument("pcb", help="Path to routed .kicad_pcb file")
+    parser.add_argument("pcb", nargs="?", help="Path to routed .kicad_pcb file")
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="Verify every routed proof bundle under verified_proofs/*/*_routed.kicad_pcb",
+    )
     args = parser.parse_args()
+
+    if args.all:
+        repo_dir = os.path.dirname(os.path.abspath(__file__))
+        pattern = os.path.join(repo_dir, "verified_proofs", "*", "*_routed.kicad_pcb")
+        pcbs = sorted(glob.glob(pattern))
+        if not pcbs:
+            print(json.dumps({"error": f"No boards found matching {pattern}"}, indent=2))
+            return 1
+        results = [run_kicad_drc(p) for p in pcbs]
+        all_passed = all(r["strict_zero_drc_pass"] for r in results)
+        summary = {
+            "total_boards": len(results),
+            "passed_boards": sum(1 for r in results if r["strict_zero_drc_pass"]),
+            "all_strict_zero_drc_pass": all_passed,
+            "boards": results,
+        }
+        print(json.dumps(summary, indent=2))
+        return 0 if all_passed else 1
+
+    if not args.pcb:
+        parser.error("Provide a .kicad_pcb path or pass --all")
 
     result = run_kicad_drc(args.pcb)
     print(json.dumps(result, indent=2))
