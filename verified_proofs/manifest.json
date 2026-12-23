@@ -47,6 +47,48 @@
       "source_note": "Open-source 4L mixed-signal reference board"
     },
     {
+      "slug": "easyduino_rp2040_4l",
+      "title": "Easyduino RP2040 (4L Multi-Layer Zones)",
+      "category": "4L All-Pour",
+      "layers": 4,
+      "pads": 245,
+      "zones": 7,
+      "tracks": 776,
+      "vias": 134,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/easyduino_rp2040_4l.zip",
+      "copper_png_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_3d.png",
+      "pcb_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_routed.kicad_pro",
+      "zip_bytes": 286573,
+      "source_note": "Open-source schematik-engineering/Easyduino"
+    },
+    {
+      "slug": "easyduino_esp32_4l",
+      "title": "Easyduino ESP32 (4L All-Pour)",
+      "category": "4L All-Pour",
+      "layers": 4,
+      "pads": 201,
+      "zones": 6,
+      "tracks": 439,
+      "vias": 69,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/easyduino_esp32_4l.zip",
+      "copper_png_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_3d.png",
+      "pcb_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_routed.kicad_pro",
+      "zip_bytes": 176100,
+      "source_note": "Open-source schematik-engineering/Easyduino"
+    },
+    {
       "slug": "marine_relay_4l_inner_gnd",
       "title": "Marine Relay Controller (4L Solid Inner Plane)",
       "category": "4L Solid Plane",
@@ -257,5 +299,5 @@
       "source_note": "Open-source Cardiff University Mars Rover Project"
     }
   ],
-  "total_boards": 12
+  "total_boards": 14
 }
