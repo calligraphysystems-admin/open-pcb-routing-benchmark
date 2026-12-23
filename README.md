@@ -52,9 +52,19 @@ python3 verify_drc_zero.py --all
 
 ---
 
-## Challenge: Try to Stump Our Router (`$0` 350-DPI Copper Proof + Free `OPENHW` Grant)
+## KiCad Engineering Teardowns & DRC Guides
 
-Have an unrouted KiCad (`.kicad_pcb`), Altium (`.PcbDoc`), Eagle (`.brd`), or Specctra (`.dsn`) board that stalled Freerouting?
+Practical, reproducible guides written for KiCad 8, 9, and 10 engineers who verify copper against native DRC before ordering boards:
+
+1. **[Why KiCad Boards Pass DRC Until You Press B](guides/kicad-press-b-zone-refill-drc.md)** - Stale zone-fill polygons, hidden ground islands, thermal-relief traps, and a copy-paste headless `pcbnew` + `kicad-cli` verification script.
+2. **[Preventing `.kicad_pro` and `.kicad_dru` Rule Drift vs. Specctra `.ses` Round-Trips](guides/kicad-pro-rule-drift-vs-freerouting.md)** - Why bare `.kicad_pcb` and `.dsn`/`.ses` workflows lose custom netclass clearances and power-rail widths, and how to lock verbatim rule parity.
+3. **[4-Layer KiCad Split-Plane and High-Density Escape Checklist](guides/kicad-4l-split-plane-escape-checklist.md)** - Continuous `In1.Cu` ground planes, anti-pad trenches, JLCPCB/PCBWay via annular rings, SMD via-in-pad risks, and 4 downloadable 4L proofs.
+
+---
+
+## Challenge: Try to Stump Our Router (`$0` Copper Proof + Free `OPENHW` Grant)
+
+Have an unrouted KiCad 8, 9, or 10 board (`.kicad_pcb` or project `.zip` with `.kicad_pro` / `.kicad_dru`) that stalled Freerouting?
 
 1. **Drop It into the Browser (`$0` Upfront)**: **[https://calligraphyeda.com](https://calligraphyeda.com)** (or click one of the **1-Tap Live Demo Boards** at the top of the page - even on mobile).
 2. **Inspect the 350-DPI Copper Proof & 3D WebGL View**: Zoom into every fine-pitch pad entry, differential pair, and ground return transition before paying a cent.
