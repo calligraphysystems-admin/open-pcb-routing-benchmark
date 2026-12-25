@@ -23,7 +23,7 @@
       "pcb_relpath": "verified_proofs/dsp_adau1452_audio/dsp_adau1452_audio_routed.kicad_pcb",
       "pro_relpath": "verified_proofs/dsp_adau1452_audio/dsp_adau1452_audio_routed.kicad_pro",
       "zip_bytes": 217761,
-      "source_note": "Open-source DSP-ADAU1452"
+      "source_note": "Open-source ohdsp/DSP-ADAU1452 (Copyright Paul Janicki 2025; TAPR Open Hardware License v1.0)"
     },
     {
       "slug": "dac_adau1966_4l",
@@ -107,7 +107,7 @@
       "pcb_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_routed.kicad_pcb",
       "pro_relpath": "verified_proofs/easyduino_rp2040_4l/easyduino_rp2040_4l_routed.kicad_pro",
       "zip_bytes": 286573,
-      "source_note": "Open-source schematik-engineering/Easyduino"
+      "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
     },
     {
       "slug": "easyduino_esp32_4l",
@@ -128,7 +128,7 @@
       "pcb_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_routed.kicad_pcb",
       "pro_relpath": "verified_proofs/easyduino_esp32_4l/easyduino_esp32_4l_routed.kicad_pro",
       "zip_bytes": 176100,
-      "source_note": "Open-source schematik-engineering/Easyduino"
+      "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
     },
     {
       "slug": "marine_relay_4l_inner_gnd",
@@ -191,7 +191,7 @@
       "pcb_relpath": "verified_proofs/easyduino_atmega_4l/easyduino_atmega_4l_routed.kicad_pcb",
       "pro_relpath": "verified_proofs/easyduino_atmega_4l/easyduino_atmega_4l_routed.kicad_pro",
       "zip_bytes": 294555,
-      "source_note": "Open-source schematik-engineering/Easyduino"
+      "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
     },
     {
       "slug": "chirp_sensor_4l",
