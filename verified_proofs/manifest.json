@@ -194,6 +194,27 @@
       "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
     },
     {
+      "slug": "easyduino_stm32f103_4l",
+      "title": "Easyduino STM32F103 (4L Multi-Layer Zones)",
+      "category": "4L All-Pour",
+      "layers": 4,
+      "pads": 169,
+      "zones": 6,
+      "tracks": 745,
+      "vias": 130,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/easyduino_stm32f103_4l.zip",
+      "copper_png_relpath": "verified_proofs/easyduino_stm32f103_4l/easyduino_stm32f103_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/easyduino_stm32f103_4l/easyduino_stm32f103_4l_3d.png",
+      "pcb_relpath": "verified_proofs/easyduino_stm32f103_4l/easyduino_stm32f103_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/easyduino_stm32f103_4l/easyduino_stm32f103_4l_routed.kicad_pro",
+      "zip_bytes": 226954,
+      "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
+    },
+    {
       "slug": "chirp_sensor_4l",
       "title": "Chirp Soil Moisture Sensor (4L)",
       "category": "4L Sensor",
@@ -425,5 +446,5 @@
       "source_note": "Open-source Cardiff University Mars Rover Project"
     }
   ],
-  "total_boards": 20
+  "total_boards": 21
 }
