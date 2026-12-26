@@ -68,6 +68,27 @@
       "source_note": "Open-source jadonk/PocketBone"
     },
     {
+      "slug": "openhardware_exg_shield_4l",
+      "title": "OpenHardwareExG Shield (4L Biopotential)",
+      "category": "4L Mixed-Signal",
+      "layers": 4,
+      "pads": 548,
+      "zones": 0,
+      "tracks": 1553,
+      "vias": 327,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/openhardware_exg_shield_4l.zip",
+      "copper_png_relpath": "verified_proofs/openhardware_exg_shield_4l/openhardware_exg_shield_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/openhardware_exg_shield_4l/openhardware_exg_shield_4l_3d.png",
+      "pcb_relpath": "verified_proofs/openhardware_exg_shield_4l/openhardware_exg_shield_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/openhardware_exg_shield_4l/openhardware_exg_shield_4l_routed.kicad_pro",
+      "zip_bytes": 121890,
+      "source_note": "Open-source OpenElectronicsLab/OpenHardwareExG_Shield (CERN OHL v1.2)"
+    },
+    {
       "slug": "4l_split_plane_471pad",
       "title": "4L Split-Plane Mixed-Signal (471 Pads)",
       "category": "4L Split-Plane",
@@ -362,6 +383,27 @@
       "source_note": "Open-source PCBench Tier T"
     },
     {
+      "slug": "libresolar_data_manager_2l",
+      "title": "LibreSolar Data Manager (2L Telemetry)",
+      "category": "2L Telemetry",
+      "layers": 2,
+      "pads": 227,
+      "zones": 0,
+      "tracks": 683,
+      "vias": 123,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/libresolar_data_manager_2l.zip",
+      "copper_png_relpath": "verified_proofs/libresolar_data_manager_2l/libresolar_data_manager_2l_copper.png",
+      "render_3d_relpath": "verified_proofs/libresolar_data_manager_2l/libresolar_data_manager_2l_3d.png",
+      "pcb_relpath": "verified_proofs/libresolar_data_manager_2l/libresolar_data_manager_2l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/libresolar_data_manager_2l/libresolar_data_manager_2l_routed.kicad_pro",
+      "zip_bytes": 47349,
+      "source_note": "Open-source LibreSolar/data-manager (CC-BY-SA-4.0)"
+    },
+    {
       "slug": "flash_programmer_2l",
       "title": "USB Flash Programmer",
       "category": "Programmer",
@@ -467,5 +509,5 @@
       "source_note": "Open-source Cardiff University Mars Rover Project"
     }
   ],
-  "total_boards": 22
+  "total_boards": 24
 }
