@@ -173,6 +173,27 @@
       "source_note": "Open-source boatcontrol NonLatchingNO30A"
     },
     {
+      "slug": "boatcontrol_no30a_4l",
+      "title": "Boatcontrol NonLatchingNO30A (4L Power)",
+      "category": "4L Power Control",
+      "layers": 4,
+      "pads": 200,
+      "zones": 0,
+      "tracks": 337,
+      "vias": 39,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/boatcontrol_no30a_4l.zip",
+      "copper_png_relpath": "verified_proofs/boatcontrol_no30a_4l/boatcontrol_no30a_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/boatcontrol_no30a_4l/boatcontrol_no30a_4l_3d.png",
+      "pcb_relpath": "verified_proofs/boatcontrol_no30a_4l/boatcontrol_no30a_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/boatcontrol_no30a_4l/boatcontrol_no30a_4l_routed.kicad_pro",
+      "zip_bytes": 30161,
+      "source_note": "Open-source antevens/boatcontrol (Solderpad Hardware License v2.1)"
+    },
+    {
       "slug": "hex_display_4l",
       "title": "4-Digit Hex Display Driver (4L)",
       "category": "4L Digital",
@@ -509,5 +530,5 @@
       "source_note": "Open-source Cardiff University Mars Rover Project"
     }
   ],
-  "total_boards": 24
+  "total_boards": 25
 }
