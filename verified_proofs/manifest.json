@@ -173,6 +173,27 @@
       "source_note": "Open-source PCBench Tier T"
     },
     {
+      "slug": "easyduino_atmega_nano_4l",
+      "title": "Easyduino ATmega Nano (4L Multi-Layer Zones)",
+      "category": "4L All-Pour",
+      "layers": 4,
+      "pads": 187,
+      "zones": 3,
+      "tracks": 613,
+      "vias": 83,
+      "unconnected": 0,
+      "drc_errors": 0,
+      "craft_strict_pass": true,
+      "opsec_verified": true,
+      "zip_relpath": "verified_proofs/easyduino_atmega_nano_4l.zip",
+      "copper_png_relpath": "verified_proofs/easyduino_atmega_nano_4l/easyduino_atmega_nano_4l_copper.png",
+      "render_3d_relpath": "verified_proofs/easyduino_atmega_nano_4l/easyduino_atmega_nano_4l_3d.png",
+      "pcb_relpath": "verified_proofs/easyduino_atmega_nano_4l/easyduino_atmega_nano_4l_routed.kicad_pcb",
+      "pro_relpath": "verified_proofs/easyduino_atmega_nano_4l/easyduino_atmega_nano_4l_routed.kicad_pro",
+      "zip_bytes": 126347,
+      "source_note": "Open-source Easyduino (upstream Hanqaqa/Easyduino, via schematik-engineering/Easyduino; CERN-OHL-P-2.0)"
+    },
+    {
       "slug": "easyduino_atmega_4l",
       "title": "Easyduino ATmega (4L, 9 Copper Zones)",
       "category": "4L All-Pour",
@@ -446,5 +467,5 @@
       "source_note": "Open-source Cardiff University Mars Rover Project"
     }
   ],
-  "total_boards": 21
+  "total_boards": 22
 }
